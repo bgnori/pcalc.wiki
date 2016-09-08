@@ -17,8 +17,9 @@
         30.32s  2.75% 72.60%    296.99s 26.89%  runtime.newobject
 
 
-・loopをいっぱい回している。
-・計算のための下準備。もっとサボれるはず。
+ * loopをいっぱい回している。
+
+ * 計算のための下準備。もっとサボれるはず。
 
     func (cr *CardRanking) calcPairwise() {
     	cr.highcards = make([]Index, 0, 5)
