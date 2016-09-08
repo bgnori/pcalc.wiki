@@ -20,8 +20,7 @@
  * loopをいっぱい回している。
 
  * 計算のための下準備。もっとサボれるはず。
-
-     func (cr *CardRanking) calcPairwise() {
+    func (cr *CardRanking) calcPairwise() {
     	cr.highcards = make([]Index, 0, 5)
     	cr.pairs = make([][][]Index, RANKS)
     	cr.threes = make([][][]Index, RANKS)
